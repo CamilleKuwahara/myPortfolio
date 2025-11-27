@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Camille Kuwahara</title>
 
-  <!-- Google Fonts (similar to your Wix look) -->
+  <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="styles.css" />
@@ -17,95 +17,54 @@
       <div class="logo">CK</div>
       <nav class="nav">
         <a href="#home" class="nav-link active">Home</a>
-        <a href="#experience" class="nav-link">Experience</a>
         <a href="#about" class="nav-link">About me</a>
+        <a href="#experience" class="nav-link">Experience</a>
         <a href="#contact" class="nav-link">Contact</a>
       </nav>
     </div>
   </header>
 
-  <!-- HERO -->
   <main>
+    <!-- HERO -->
     <section id="home" class="hero">
       <div class="container hero-inner">
         <div class="hero-text">
           <h1 class="hero-name">Camille Kuwahara</h1>
-          <p class="hero-tagline">Driven by curiosity, grounded in intention</p>
+          <p class="hero-tagline">Driven by curiosity, grounded in intention.</p>
           <a href="#contact" class="btn-primary">Connect Now</a>
         </div>
         <div class="hero-image-wrapper">
-          <!-- Replace with your own image path -->
-          <img src="images/camille-hero.jpg" alt="Camille Kuwahara" class="hero-image" />
+          <img src="images/cmk_cv.jpg" alt="Camille Kuwahara" class="hero-image" />
         </div>
       </div>
     </section>
 
-    <!-- ABOUT -->
     <section id="about" class="section about">
-      <div class="container">
-        <h2 class="section-title">About Camille</h2>
-        <div class="about-layout">
-          <div class="about-main">
-            <p>
-              Hi, I’m Camille, a senior Computer Science student at UT Austin who’s
-              passionate about blending creativity, technology, and human-centered design.
-            </p>
-            <p>
-              I love building thoughtful experiences, exploring new ideas, and finding
-              ways to make technology feel more intuitive and meaningful. My interests
-              span product thinking, design, and building projects that challenge me to grow.
-            </p>
-          </div>
-          <div class="about-side">
-            <p>
-              Outside of tech, I’m a dancer, a design enthusiast, and someone who loves
-              learning Japanese and exploring new cultures. I’m driven by curiosity,
-              connection, and the excitement of turning ideas into something real.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+  <div class="container">
+    <h2 class="section-title">About Camille</h2>
 
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section experience">
-      <div class="experience-header-bg"></div>
-      <div class="container experience-inner">
-        <div class="experience-heading">
-          <h2 class="section-title">Experience</h2>
-          <p class="section-intro">
-            Hi, welcome to my experience page. My work spans student leadership,
-            technical projects, and community initiatives, all focused on creating
-            better and more meaningful experiences.
-          </p>
-        </div>
+    <div class="about-text-block">
+      <p>
+        Hi, I’m Camille, a senior Computer Science student at UT Austin who’s
+        passionate about blending creativity, technology, and human-centered design.
+      </p>
+      <p>
+        I love building thoughtful experiences, exploring new ideas, and finding ways
+        to make technology feel more intuitive and meaningful. My interests span
+        product thinking, design, and building projects that challenge me to grow.
+      </p>
 
-        <hr class="divider" />
+        <p>
+        Outside of tech, I’m a dancer, a design enthusiast, and someone who loves
+        learning Japanese and exploring new cultures. I’m driven by curiosity,
+        connection, and the excitement of turning ideas into something real.
+      </p>
+    </div>
 
-        <!-- Experience item -->
-        <div class="experience-item">
-          <div class="experience-image-wrapper">
-            <!-- Optional texture image -->
-            <img src="images/texture-1.jpg" alt="Abstract texture" class="experience-image" />
-          </div>
-          <div class="experience-content">
-            <h3 class="experience-role">Freetail Hackers<br />Outreach Director</h3>
-            <p>
-              I led a seven-person outreach team where I built new workflows,
-              set creative direction, and helped run multi-channel campaigns
-              across UT Austin. I spent a lot of time understanding our audience
-              through data—segmenting groups, testing ideas, and refining
-              our messaging.
-            </p>
-            <p>
-              That work paid off: our campaigns reached over 150k people,
-              drove more than 1,100 interactions, and grew our social presence
-              by 158%.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+
+  </div>
+</section>
+
 
     <!-- EDUCATION -->
     <section class="section education">
@@ -119,7 +78,7 @@
 
         <div class="education-grid">
           <div class="education-item">
-            <div class="edu-icon">▤</div>
+          <img src="images/icons/flower2.png" alt="Education icon">
             <div>
               <p class="edu-school">The University of Texas at Austin</p>
               <p class="edu-degree">Bachelor of Science in Computer Science</p>
@@ -127,7 +86,7 @@
           </div>
 
           <div class="education-item">
-            <div class="edu-icon">↪</div>
+               <img src="images/icons/flower.png" alt="Education icon">
             <div>
               <p class="edu-school">Lone Star College – Montgomery</p>
               <p class="edu-degree">Associate of Science</p>
@@ -137,11 +96,113 @@
       </div>
     </section>
 
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section experience">
+      <div class="container experience-inner">
+        <div class="experience-heading">
+          <h2 class="section-title">Experience</h2>
+          <p class="section-intro">
+            My work spans software development, consulting, and student leadership —
+            all centered on building thoughtful, human-centered experiences.
+          </p>
+        </div>
+
+        <!-- 1. Freetail Hackers -->
+        <div class="experience-item">
+          <div class="experience-text">
+            <h3 class="experience-role">Freetail Hackers</h3>
+            <p class="experience-subrole">Outreach Director</p>
+            <p>
+              I led a seven-person outreach team, building workflows, setting creative
+              direction, and running multi-channel campaigns across UT Austin. I focused on
+              understanding our audience through data—segmenting groups, testing ideas, and
+              refining our messaging.
+            </p>
+            <p>
+              Our efforts reached over 150k people, drove 1,100+ interactions, and grew our
+              social presence by 158%, helping more students discover hackathons and feel
+              confident enough to participate.
+            </p>
+          </div>
+          <div class="experience-image-wrapper">
+            <img src="images/FreetailBat.png" alt="Abstract texture" class="experience-image" />
+          </div>
+        </div>
+
+        <!-- 2. Teacher Reuse (reverse) -->
+        <div class="experience-item reverse">
+          <div class="experience-text">
+            <h3 class="experience-role">Community-Focused CRM &amp; Operations</h3>
+            <p class="experience-subrole">Student Consultant · Teacher Reuse</p>
+            <p>
+              As part of a student consulting project, I worked with Teacher Reuse to
+              understand their workflows and evaluate CRM options that could support their
+              long-term growth. I reorganized their contact management system by cleaning
+              messy data and designing a clearer structure for tracking volunteers, donors,
+              and community partners.
+            </p>
+            <p>
+              I also delivered a full CRM recommendation and helped set up a fundraising
+              platform, giving them a more reliable and sustainable way to manage outreach
+              and donor engagement.
+            </p>
+          </div>
+          <div class="experience-image-wrapper">
+            <img src="images/recycle.jpg" alt="Aerial view of shoreline" class="experience-image" />
+          </div>
+        </div>
+
+        <!-- 3. SEO Tech Developer -->
+        <div class="experience-item">
+          <div class="experience-text">
+            <h3 class="experience-role">SEO Tech Developer</h3>
+            <p class="experience-subrole">Software Developer Intern</p>
+            <p>
+              I worked on building and deploying full-stack web apps with Flask, MySQL,
+              and JavaScript, improving both the front-end experience and backend flow.
+              I collaborated with my team through agile sprints—designing features, writing
+              tests, and reviewing code to keep our projects clean and scalable.
+            </p>
+            <p>
+              Along the way, I completed 300+ hours of technical training in full-stack
+              development, using what I learned to contribute to real projects.
+            </p>
+          </div>
+          <div class="experience-image-wrapper">
+            <img src="images/coding.jpg" alt="Desert landscape" class="experience-image" />
+          </div>
+        </div>
+
+        <!-- 4. Japanese Association (reverse) -->
+        <div class="experience-item reverse">
+          <div class="experience-text">
+            <h3 class="experience-role">Japanese Association</h3>
+            <p class="experience-subrole">Junior Officer · Graphics Chair</p>
+            <p>
+              I created graphic campaigns for meetings and social events, designing Canva
+              visuals aligned with the organization’s style. I collaborated with the officer
+              team each week to create promotional materials and keep events running smoothly.
+            </p>
+            <p>
+              One of my favorite projects was <em>Golden Week</em>, a cultural event with
+              300+ attendees, where I helped with design, logistics, and coordinating
+              interactive games.
+            </p>
+          </div>
+          <div class="experience-image-wrapper">
+            <img src="images/JA.jpg" alt="Sand patterns" class="experience-image" />
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- CERTIFICATIONS -->
     <section class="section certifications">
       <div class="container">
-        <h2 class="section-title">Certifications</h2>
-        <p class="section-subtitle">Accomplishments</p>
+        <div class="cert-header">
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">Accomplishments</p>
+        </div>
 
         <hr class="divider" />
 
@@ -179,43 +240,103 @@
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="section contact">
+        <!-- PROJECTS -->
+    <section id="projects" class="section projects">
       <div class="container">
-        <h2 class="section-title">Contact</h2>
-        <p class="section-intro">
-          Feel free to reach out for collaborations, opportunities, or to discuss tech-related projects.
+        <div class="projects-header">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-subtitle">Technical Projects</p>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="project-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <h3>Pintos Operating System</h3>
+            <p class="project-role">Developer</p>
+            <p>
+              Collaborated in a team of four to implement core OS features in C on
+              the PintOS framework, including thread management, scheduling, virtual
+              memory, file systems, and user programs.
+            </p>
+            <p>
+              Designed and optimized scheduling and synchronization mechanisms using
+              semaphores, condition variables, and locks to ensure concurrency and
+              thread safety.
+            </p>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card">
+            <h3>Pascal Compiler</h3>
+            <p class="project-role">Developer</p>
+            <p>
+              Built a compiler that translates a Pascal-like language into x86-64
+              assembly by implementing lexical analysis, parsing, semantic checks,
+              and code generation.
+            </p>
+            <p>
+              Optimized generated code with minimal register usage and a proper
+              stack-frame setup to reflect efficient low-level execution.
+            </p>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card">
+            <h3>Mediatainment Web App</h3>
+            <p class="project-role">Developer</p>
+            <p>
+              Developed a content recommendation website that integrates HTML, CSS,
+              and Python to fetch personalized book, game, and movie suggestions
+              using user input and APIs.
+            </p>
+            <p>
+              Focused on designing a simple, intuitive UI so users can quickly
+              discover new media based on their interests.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- LET'S CONNECT -->
+    <section id="contact" class="section contact connect-section">
+      <div class="container connect-inner">
+        <h2 class="section-title">Let’s Connect</h2>
+        <p class="connect-text">
+          I'd love to hear from you! Whether you have a question, want to collaborate, 
+          or just want to say hi, feel free to reach out.
         </p>
 
-        <form class="contact-form" action="mailto:your.email@utexas.edu" method="post" enctype="text/plain">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="first-name">First name *</label>
-              <input type="text" id="first-name" name="first-name" required />
-            </div>
-            <div class="form-group">
-              <label for="last-name">Last name *</label>
-              <input type="text" id="last-name" name="last-name" required />
-            </div>
-          </div>
+        <div class="connect-links">
+        <a href="mailto:your.email@utexas.edu" class="connect-link">
+            <span class="connect-icon">
+            <img src="images/icons/gmail.svg" alt="Email icon">
+            </span>
+            <span>c.kuwahara.design@gmail.com</span>
+        </a>
 
-          <div class="form-group">
-            <label for="email">Email *</label>
-            <input type="email" id="email" name="email" required />
-          </div>
+        <a href="https://www.linkedin.com/in/your-linkedin" target="_blank" rel="noopener" class="connect-link">
+            <span class="connect-icon">
+            <img src="images/icons/linkedin.svg" alt="LinkedIn logo">
+            </span>
+            <span>LinkedIn</span>
+        </a>
 
-          <div class="form-group">
-            <label for="phone">Phone</label>
-            <input type="tel" id="phone" name="phone" />
-          </div>
+        <a href="https://github.com/your-github" target="_blank" rel="noopener" class="connect-link">
+            <span class="connect-icon">
+            <img src="images/icons/github.svg" alt="GitHub logo">
+            </span>
+            <span>GitHub</span>
+        </a>
+        </div>
 
-          <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="4"></textarea>
-          </div>
 
-          <button type="submit" class="btn-primary">Submit</button>
-        </form>
+        <a href="mailto:your.email@utexas.edu" class="btn-primary connect-btn">
+          Send a Message
+        </a>
       </div>
     </section>
   </main>
@@ -227,7 +348,6 @@
   </footer>
 
   <script>
-    // tiny script just to keep the year updated
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
